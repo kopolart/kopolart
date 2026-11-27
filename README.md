@@ -140,6 +140,7 @@ I'm open to:
 - 🔗 [LinkedIn](https://linkedin.com/in/ali-yousefi-choobini)
 - ✈️ Telegram: [@contact_yousefi](https://t.me/contact_yousefi) · Channel: [@kopolart](https://t.me/kopolart)
 - ✉️ contact.yousefi@gmail.com
+- 🔗 [Kopolart at Bazzar](https://cafebazaar.ir/app/ir.kopolart.app)
 
 ---
 
