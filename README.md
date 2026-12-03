@@ -26,8 +26,8 @@ I'm a researcher and software engineer with **6+ years of experience**. My resea
 - 🏛️ Lead web developer and systems administrator at **Sepahan University**.
 - 🏗️ I build with **ASP.NET Core**, **Clean Architecture**, and **SOLID** principles, with strong Persian/RTL support.
 - 🎓 M.Sc. in Computer Engineering (Software Engineering), **GPA 19.49/20, ranked #1 in cohort**.
-- 👨‍🏫 University instructor teaching **Artificial Intelligence** and **Programming Fundamentals**.
-- 🎨 Graphic designer experienced with Photoshop, Illustrator, After Effects, and Dimension.
+- 👨‍🏫 University instructor teaching **Artificial Intelligence** and **Programming Fundamentals** at Sepahan Institute and Ashrafi Esfahani University.
+- 🎨 Graphic designer: branding, logo design, UI/UX, marketing materials using Photoshop, Illustrator, After Effects, Dimension. Portfolio: [josephy.ir/projects](https://josephy.ir/projects).
 
 ## 🔬 Research
 
@@ -80,6 +80,8 @@ Full list: [ORCID](https://orcid.org/0009-0007-8108-8938) · [Google Scholar](ht
 | 🏫 **Classroom Scheduling System** | Automated scheduling and resource management for university departments. It eliminated scheduling collisions and improved room utilization by **30%**. |
 | 🎓 **Thesis Defense Automation** | C# WinForms + SQL Server app for committee assignment, scoring, and automated certificate generation. |
 | 💎 **Jewelry Invoicing & Inventory** | Desktop software for gold purity margins, taxes, labor costs, barcode printing, and audit trails. |
+| 🌐 **Sepahan University Portal** | Complete rewrite of [sepahan.ac.ir](https://sepahan.ac.ir) (ASP.NET MVC): class scheduling, course management, student portal, RBAC, CSRF protection, SQL injection prevention. Achieved **#1 organic Google ranking** for regional searches. |
+| 🏪 **TraderFa E-Commerce** | Financial trading platform [traderfa.com](https://traderfa.com) with ASP.NET Core + Tailwind CSS: dynamic cart, payment gateway, automated invoicing, transaction verification. |
 | 🎨 **Color Converter** | Web-based color conversion tool supporting HEX, RGB, HSL, CMYK, HSV with tints, shades, named colors, and WCAG contrast checks. |
 | 🎨 **Color Harmony** | Color palette generator for complementary, analogous, triadic, split-complementary, tetradic, and monochromatic schemes with two-color mixer. |
 | 🖼️ **Image Color Picker** | Browser-based eyedropper tool to sample exact pixel colors from images with magnifier and multiple format export. |
@@ -106,6 +108,17 @@ Open-source research code, documentation, Windows utilities, browser tooling, an
 | 🖼️ **[Image Watermark Tool](https://github.com/kopolart/image-watermark-tool)** | Add text watermarks to photos in the browser: live preview, 9-position grid, tiling, rotation, opacity and full-resolution PNG/JPG/WebP export. Nothing is uploaded to a server. [Live demo](https://kopolart.github.io/image-watermark-tool/) | JavaScript · GitHub Pages |
 | 🤖 **[Activation Functions Benchmark](https://github.com/kopolart/activation-functions-benchmark)** | Controlled PyTorch benchmark of Sigmoid, Tanh, ReLU, and LeakyReLU in a deep MLP - optimization dynamics, gradient health, dead units, and reproducibility. | Python · PyTorch · Jupyter Notebook |
 
+## 📚 Publications
+
+| Title | Venue | Year | Link |
+|-------|-------|------|------|
+| Performance Benchmarking of Load Balancers and Service Brokers in Heterogeneous Clouds Using CloudAnalyst | Journal of Computing and Security in Engineering | 2025 | [DOI](https://doi.org/10.22034/jcse.2025.561324.1069) |
+| Performance Evaluation of Common Load Balancing Strategies in Heterogeneous Cloud Environments | National Conference on Administrative Sciences & Engineering in AI Age | 2026 | [Link](https://www.jdcs.ir/article_238722.html) |
+| Performance-Aware Hybrid Throttled-ESCE Load Balancing with Two-Stage Threshold Mechanism | Distributed Computing and Distributed Systems Journal | 2026 | [Link](https://www.jdcs.ir/article_238722.html) |
+| An Enhanced Throttled Load Balancing Approach for Improved Efficiency in Heterogeneous Cloud Environments | Information Technology in Engineering Design | 2026 (accepted) | [Link](https://sanad.iau.ir/en/Journal/ited/Article/1221391) |
+
+Full list: [ORCID](https://orcid.org/0009-0007-8108-8938) · [Google Scholar](https://scholar.google.com/citations?user=7YGviM0AAAAJ&hl=en)
+
 ## 💼 Experience
 
 | Role | Organization | Period |
@@ -115,6 +128,8 @@ Open-source research code, documentation, Windows utilities, browser tooling, an
 | **Full-Stack Web Developer** | [Sepahan Counseling & Psychology Center](https://moshaver.sepahan.ac.ir/) | Summer 2026 – Present (design & ongoing support) |
 | **E-Commerce Full-Stack Developer** | [TraderFa](https://traderfa.com) | Summer 2022 |
 | **Desktop & Automation Engineer** | Freelance | 2019 – Present |
+| **University Instructor** | Sepahan Institute / Ashrafi Esfahani University | 2023 – Present |
+| **Graphic Designer** | Freelance / KopolArt | 2019 – Present |
 
 <details>
 <summary><b>Highlights</b></summary>
@@ -123,18 +138,21 @@ Open-source research code, documentation, Windows utilities, browser tooling, an
 - Implemented RBAC, Anti-CSRF protection, secure session management, and SQL injection prevention on the university portal.
 - Built an appointment booking and intake portal with encrypted records, and reached **#1 organic Google ranking** for regional consultation searches through technical SEO and schema markup.
 - Managed VMware ESXi infrastructure, hypervisor configuration, and backups.
+- Teaching: **Artificial Intelligence** and **Programming Fundamentals** courses.
+- Graphic Design: Branding, logo design, UI/UX, marketing materials using Photoshop, Illustrator, After Effects, Dimension.
 
 </details>
 
 ## 🎓 Education & Certifications
 
-- **M.Sc. in Computer Engineering (Software Engineering)**, Ashrafi Esfahani University, 2023 – 2025, GPA **19.49/20** (Top Honors)
+- **M.Sc. in Computer Engineering (Software Engineering)**, Ashrafi Esfahani University, 2023 – 2025, GPA **19.49/20** (Top Honors, Rank #1)
   Thesis: *Improving the Throttled Algorithm for Load Balancing Among Virtual Machines Across Different Data Centers*
 - **B.Sc. in Computer Engineering (Software Engineering)**, Sepahan Institute of Higher Education, 2018 – 2022, GPA 17.53/20
   Thesis: *Developing the Web Portal for the Sepahan Institute of Higher Education Science and Technology*
-- ASP.NET Core Comprehensive Web Development (TopLearn)
-- ASP.NET MVC Core & Clean Architecture (TopLearn)
-- Advanced .NET MAUI Cross-Platform Development (TopLearn)
+- **Certifications:**
+  - ASP.NET Core Comprehensive Web Development (TopLearn)
+  - ASP.NET MVC Core & Clean Architecture (TopLearn)
+  - Advanced .NET MAUI Cross-Platform Development (TopLearn)
 
 ## 🤝 Let's Collaborate
 
