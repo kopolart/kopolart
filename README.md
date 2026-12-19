@@ -53,9 +53,8 @@ Full list: [ORCID](https://orcid.org/0009-0007-8108-8938) · [Google Scholar](ht
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#"/>
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="48" height="48" alt="SQL Server"/>
-  <img src="https://skillicons.dev/icons?i=dotnet,html,css,js,tailwind,bootstrap,py,sklearn,linux,git,github,ps,ai,ae,pytorch,jupyter&theme=dark" alt="Development and design skills"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,tailwind,bootstrap,py,sklearn,linux,git,github,ps,ai,ae,pytorch,jupyter&theme=dark" alt="Development and design skills"/>
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="SQL Server" height="48"/>
 </p>
 
 | Area | Technologies |
