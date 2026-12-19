@@ -53,7 +53,7 @@ Full list: [ORCID](https://orcid.org/0009-0007-8108-8938) · [Google Scholar](ht
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,tailwind,bootstrap,py,sklearn,linux,git,github,ps,ai,ae,pytorch,jupyter&theme=dark" alt="Development and design skills"/>
+  <img src="https://skillicons.dev/icons?i=cs,sqlserver,dotnet,html,css,js,tailwind,bootstrap,py,sklearn,linux,git,github,ps,ai,ae,pytorch,jupyter&theme=dark" alt="Development and design skills"/>
 </p>
 
 | Area | Technologies |
