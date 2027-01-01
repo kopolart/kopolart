@@ -19,7 +19,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a researcher and software engineer with **6+ years of experience**. My research focuses on adaptive load balancing and VM scheduling in heterogeneous cloud environments. In industry, I design, build, and scale enterprise web platforms, RESTful APIs, and cross-platform apps in the **Microsoft .NET ecosystem**.
+I'm a researcher and software engineer with **8+ years of experience**. My research focuses on adaptive load balancing and VM scheduling in heterogeneous cloud environments. In industry, I design, build, and scale enterprise web platforms, RESTful APIs, and cross-platform apps in the **Microsoft .NET ecosystem**.
 
 - ☁️ **Researcher** in cloud computing: published work on Throttled-ESCE hybrid load balancing and CloudAnalyst-based benchmarking (see [Publications](#-selected-publications)).
 - 🚀 Founder and lead architect of **[KopolArt](https://kopolart.ir)**, a platform serving **100K+ monthly** designers and developers with color tools, palettes, and wallpapers.
